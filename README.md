@@ -2,11 +2,11 @@
 
 # MyEditor
 
-**Record, cut and mix sound on your phone.**
+**Record, make beats, cut and mix on your phone. Sing, and Auto builds a song around your voice.**
 
 ### [Download for Android](https://github.com/epicproject/audio-editor-releases/raw/main/MyEditor.apk)
 
-Version 0.5.0 test. Android 10 or newer. 53 MB.
+Version 0.6.0 test. Android 10 or newer. 54 MB.
 
 </div>
 
