@@ -20,3 +20,7 @@ This is a test version. Keep a copy of any recording you cannot make again.
 ## Made with
 
 [JUCE](https://juce.com), [SQLite](https://sqlite.org), [LAME](https://lame.sourceforge.io) 3.100 (LGPL), and the fonts Inter, Space Grotesk and Mukta (SIL Open Font License).
+
+## Epic Music Studio
+
+The next version is called Epic Music Studio. [Privacy policy](PRIVACY.md). [Source of LAME](lame-3.100-source.zip), the MP3 library in the app (LGPL).
