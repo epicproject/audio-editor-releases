@@ -2,13 +2,13 @@
 
 # Epic Music Studio: privacy policy
 
-Last changed: 27 December 2026
+Last changed: 28 December 2026
 
 This is the privacy policy of Epic Music Studio, an app for recording and editing sound, made by the developer named on its Google Play page.
 
 ## In short
 
-Epic Music Studio collects nothing. Your recordings, songs and settings stay on your phone. The app has no accounts, no ads and no tracking, and it does not ask for access to the internet.
+Epic Music Studio collects nothing. Your recordings, songs and settings stay on your phone. The app has no accounts, no ads and no tracking. It uses the internet for one thing only: to download a file you ask for.
 
 ## The microphone
 
@@ -19,6 +19,10 @@ The app uses the microphone only when you tap Record, record an instrument, or s
 Recordings and projects are kept in the app's own storage on your phone. Files you export are saved in Music/Epic Music Studio. The app opens other sound files only when you choose them.
 
 Nothing is sent to the developer or to anyone else. When you tap Share, your phone passes the exported file to the app you choose, and that app's own privacy policy then applies.
+
+## The internet
+
+Taking a song apart into voice and instruments needs a file that is not part of the app. When you tap Download, the app gets it from GitHub (github.com), once. As with any download, GitHub then sees your phone's internet address, and GitHub's privacy statement applies. Your songs are not sent: they are taken apart on your phone. The app does not use the internet for anything else.
 
 ## Keeping and deleting
 
