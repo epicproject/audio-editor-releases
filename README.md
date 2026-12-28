@@ -24,3 +24,5 @@ This is a test version. Keep a copy of any recording you cannot make again.
 ## Epic Music Studio
 
 The next version is called Epic Music Studio. [Privacy policy](PRIVACY.md). [Source of LAME](lame-3.100-source.zip), the MP3 library in the app (LGPL).
+
+[split-model-1](split-model-1/README.md) is the file it downloads to take a song apart, made from [Spleeter](https://github.com/deezer/spleeter) by Deezer (MIT License).
